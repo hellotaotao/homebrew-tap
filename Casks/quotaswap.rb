@@ -1,6 +1,6 @@
 cask "quotaswap" do
-  version "0.3.2"
-  sha256 "749edfa91c4e922a3a8e54921bbd2a379e9dad6616510f0f98caceb497b6e03e"
+  version "0.3.3"
+  sha256 "07d6738eb53ee54df19ec4e25737e2dbb3b916cd3cc374c25b2da809048cb7bd"
 
   url "https://github.com/hellotaotao/QuotaSwap/releases/download/v#{version}/QuotaSwap-#{version}.dmg"
   name "QuotaSwap"
